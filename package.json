@@ -1,0 +1,21 @@
+{
+  "name": "joy-bot",
+  "version": "2.0.0",
+  "description": "Modular Telegram Bot — Telegraf Framework",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": ["telegram", "bot", "telegraf", "modular"],
+  "author": "Joy",
+  "license": "MIT",
+  "dependencies": {
+    "telegraf": "^4.16.3",
+    "axios": "^1.6.7",
+    "sharp": "^0.33.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
